@@ -1,52 +1,334 @@
 Test
 
-#EXTINF:-1 tvg-logo="https://freeview.github.io/iptv/logos/channel-5.png",Channel 5 
+#EXTM3U
+
+
+#EXTINF:-1 tvg-id="5002" tvg-name="Ch 5 (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/ch-5-hd.png" group-title="Singtel",Ch 5 (HD)
 #EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=68789069812d49479a333c699931ac72:80b9ca05761a15a2243f8ff3897de476
-https://fta.singteltvgo.com/out/v1/447a44fdc4d345e18cb4d3c5f09f78bd/manifest.mpd|X-Forwarded-For=119.56.77.101
+https://fta.singteltvgo.com/out/v1/447a44fdc4d345e18cb4d3c5f09f78bd/manifest.mpd
 
-#EXTINF:-1 group-title="Singapore" tvg-id="Ch.5.(HD).sg" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=%27png%27&Quality=85&ImageId=%275721245%27&EntityType=%27Item%27&EntityId=%2797098%27&Width=1920&Height=1080",Channel 5 (B)
+
+#EXTINF:-1 tvg-id="5003" tvg-name="Ch 8 (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/ch-8-hd.png" group-title="Singtel",Ch 8 (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fb3e1afa8ae545f5a99d40baefd8a8d8:6432f742cd17eb5aedc3d68a3a61079c
-https://rest-as.ott.kaltura.com/api_v3/service/assetFile/action/playManifest/partnerId/147/assetId/316288/assetType/media/assetFileId/5754116/contextType/PLAYBACK/isAltUrl/False/a.mpd
-
-#EXTINF:-1 tvg-logo="https://freeview.github.io/iptv/logos/channel-8.png",Channel 8 
-https://d34e90s3s13i7n.cloudfront.net/hls/ch8ctv/master02.m3u8 
-
-#EXTINF:-1 tvg-logo="https://freeview.github.io/iptv/logos/channel-u.png",Channel U 
-https://d3inlz9elsutjl.cloudfront.net/hls/chuctv/master02.m3u8 
-
-#EXTINF:-1 tvg-logo="https://freeview.github.io/iptv/logos/channel-newsasia.png",Channel NewsAsia 
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-
-#EXTINF:-1 tvg-logo="https://freeview.github.io/iptv/logos/suria.png",Suria 
-https://d11h6a6nhl9kj9.cloudfront.net/hls/suriactv/master02.m3u8 
-
-#EXTINF:-1 tvg-logo="https://freeview.github.io/iptv/logos/vasantham.png",Vasantham 
-https://d39v9xz8f7n8tk.cloudfront.net/hls/vsnthmctv/master02.m3u8 
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/channel-5-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Channel 5
-https://biptv.s.gy/channel5sg
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/channel-8-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Channel 8
-https://biptv.s.gy/channel8sg
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/channel-u-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Channel U
-https://biptv.s.gy/channelusg
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/suria-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Suria
-https://biptv.s.gy/suriasg
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vasantham-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Vasantham
-https://biptv.s.gy/vasanthamsg
+#KODIPROP:inputstream.adaptive.license_key=a6ee174aab8b4c72ab84138852e12208:c825bf8f443396a2eba5f988d34e4e07
+https://fta.singteltvgo.com/out/v1/d639f41e3384446680188b64b211d155/manifest.mpd
 
 
-#EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD",Fox Business Network (576p)
-https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-#EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD",Fox Business Network (480p)
-https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
-#EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD",Fox Business Network
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://103.253.74.210:7070/stream/125/index.m3u8
+#EXTINF:-1 tvg-id="5004" tvg-name="Suria (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/suria-hd.png" group-title="Singtel",Suria (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c42878f298ce4a6c9e158f0b50dc3c53:046297f343b800aeacb320eacf47594d
+https://fta.singteltvgo.com/out/v1/f190a2449b0c45a5914faeefa10971f7/manifest.mpd
 
-#EXTINF:-1 tvg-id="31" group-title="News & Opinion" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/TV/thumbnail/NEWS NATION Channel Logo.png", News Nation
-https://newsnation.cdn.runn.tv/nnnational/index.m3u8
+
+#EXTINF:-1 tvg-id="5005" tvg-name="Vasantham (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/vasantham-hd.png" group-title="Singtel",Vasantham (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba582d8184c340d4b2505cd930b15a1b:050ed47e02891fae62ec7f3f9063fc9d
+https://fta.singteltvgo.com/out/v1/15b9576df4a94bc7bef6afc7912f1320/manifest.mpd
+
+
+#EXTINF:-1 tvg-id="5006" tvg-name="CNA" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cna.png" group-title="Singtel",CNA
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7e03a5970a2d44d58dc9d22c58439c81:115ae3c7612c76fbdb580c5518d910ca
+https://fta.singteltvgo.com/out/v1/96a97eee7711497db97c811328468429/manifest.mpd
+
+
+#EXTINF:-1 tvg-id="5007" tvg-name="MediaCorp Ch U" tvg-logo="https://asset.v3.singtelcast.com/channel/img/mediacorp-ch-u.png" group-title="Singtel",MediaCorp Ch U
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fab2349f803c4b1884706ad6f800af7d:302c2e5f8b3a3566ef14458f2dbb95bd
+https://fta.singteltvgo.com/out/v1/d78d74cde0604e1dae7d2f38e4475dd4/manifest.mpd
+
+
+#EXTINF:-1 tvg-id="5111" tvg-name="mio Sports" tvg-logo="https://asset.v3.singtelcast.com/channel/img/mio-sports.png" group-title="Singtel",mio Sports
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ec5fd70c74614556ae6cd5b0bd51435d:6b87f4cba36cf5207539f8f2e37857ae
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5111/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5112" tvg-name="mio Sports 2" tvg-logo="https://asset.v3.singtelcast.com/channel/img/mio-sports-2.png" group-title="Singtel",mio Sports 2
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dcc234e37249479cb0ff0c37e4cb04eb:3fb57fcc16fa6ef20e28c34f5baf88f6
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5112/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5113" tvg-name="mio Sports 3" tvg-logo="https://asset.v3.singtelcast.com/channel/img/mio-sports-3.png" group-title="Singtel",mio Sports 3
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2f5aef28cfe24b09ba7a90c1e77658ef:fdcdf0912d95bb372c7a4aa92f8b0478
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5113/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6114" tvg-name="SPOTV (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/spotv-hd.png" group-title="Singtel",SPOTV (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=18b2582215aa487d8c3282c2b3215d79:879d729f9834152ec66fdde64c65c216
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6114/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6115" tvg-name="SPOTV 2 (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/spotv-2-hd.png" group-title="Singtel",SPOTV 2 (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a26e6dfcb9e64247ae2b42027006f896:877e16a7a0ae2ab52a435e2f7d7fb6f1
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6115/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6119" tvg-name="Fight Sports (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/fight-sports-hd.png" group-title="Singtel",Fight Sports (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=079f84f2539b44ecaf14b8afa6cc145d:ad312aaac3afc04150d8f320192b5800
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6119/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6126" tvg-name="beIN SPORTS (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/bein-sports-hd.png" group-title="Singtel",beIN SPORTS (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4cb41e8bddd4a10b64c200426a9ab22:59a83da56ed995a07ba22f1716479b9f
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6126/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6127" tvg-name="beIN SPORTS 2 (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/bein-sports-2-hd.png" group-title="Singtel",beIN SPORTS 2 (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9216a28340b442bda2135bf356665664:891b637d93f6c29cbd7f4eeda42f7952
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6127/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6110" tvg-name="beIN SPORTS 3 (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/bein-sports-3-hd.png" group-title="Singtel",beIN SPORTS 3 (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f57a214e13ee474594c36f90fdcdfbb6:3a108ab09778a58f55d5871b28d6c090
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6110/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+
+
+#EXTINF:-1 tvg-id="5151" tvg-name="Sky News HD" tvg-logo="https://asset.v3.singtelcast.com/channel/img/sky-news-hd.png" group-title="Singtel",Sky News HD
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e549b462da084872a9b006f09b489ac4:ab90b752b599160306eb424697639ac4
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5151/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5155" tvg-name="CGTN (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cgtn.png" group-title="Singtel",CGTN (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa79547d12104cccb98a7f8607567329:50910e0525dfd0b72baa824eff3af690
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5155/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5157" tvg-name="NHK World - Japan" tvg-logo="https://asset.v3.singtelcast.com/channel/img/nhk-world-japan.png" group-title="Singtel",NHK World - Japan
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1953936b018747a6aa2ea4a61497661b:1c354f7fe79a8d44d7ed62d8a7262cee
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5157/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5041" tvg-name="France 24 (English)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/france-24-english.png" group-title="Singtel",France 24 (English)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=57081fdd49d442f08eea23c0e1927da9:b8b1b4137ea363051c96698c4b9936ee
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5041/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5161" tvg-name="DW (English)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/dw-english.png" group-title="Singtel",DW (English)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27b5ffa87eff43b49f91aa42377c0ceb:d59c9b67b698d51d0b02cc08f8460f32
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5161/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5165" tvg-name="FOX News Channel HD" tvg-logo="https://asset.v3.singtelcast.com/channel/img/fox-news-channel.png" group-title="Singtel",FOX News Channel HD
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7d92ae8f28e64311bf685cb0c5e5dbf2:462e88cb65563670c87798883bb5ac81
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5165/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6166" tvg-name="BBC News (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/bbc-news.png" group-title="Singtel",BBC News (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ee776d2814a14242a0d6ae04c0db158b:ac49c9232f692939fb15478e43ab82ff
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6166/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5167" tvg-name="CNN International" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cnn.png" group-title="Singtel",CNN International
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f2cebab43db4910bbdfd35735e700df:3775f9e4b1f0b0c29f7f6f68dc4a6aae
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5167/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5202" tvg-name="Discovery Ch (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/discovery-ch-hd.png" group-title="Singtel",Discovery Ch (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8a1008a9be7d4be2a7106efc8efb450e:7d3c490a6509ad864a45f764ce59bb7a
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5202/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6203" tvg-name="BBC Earth (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/bbc-earth-hd.png" group-title="Singtel",BBC Earth (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5fc33657854d1a8eb3ac863fb283d1:d319e326b6541df8c25d13913e7839a5
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6203/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5206" tvg-name="C+I (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/c-i-hd.png" group-title="Singtel",C+I (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9a80378f0eea4db6ae3a4290308056f1:f1f476d6487b6a4a25e26fac3e3385bd
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5206/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5208" tvg-name="Animal Planet (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/animal-planet-hd.png" group-title="Singtel",Animal Planet (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d4abc4b798544a26b3f51b189d7ee561:7e7eccafa63576d0b6341612654d7e31
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5208/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5209" tvg-name="HISTORY (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/history-hd.png" group-title="Singtel",HISTORY (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ce8a2bf299064479a9e5a26b445a6ed7:97583162b070ad6765673634559fe1e6
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5209/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5211" tvg-name="CGTN-Documentary" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cgtn-documentary.png" group-title="Singtel",CGTN-Documentary
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7dedc2369da441c98ab1e0fe67b3b41b:0f4a5b43e42a9a1ceb894d24ce666fc4
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5211/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5226" tvg-name="Cartoon Network (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cartoon-network-hd.png" group-title="Singtel",Cartoon Network (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=630d281c4f6443dda9f9ab6ee36a09dc:19dfd04eaf2476ffbc3a13452f196359
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5226/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6236" tvg-name="CBeebies (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cbeebies-hd.png" group-title="Singtel",CBeebies (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3819f132699f496e96fd6a2a2ce79508:9ce9ebaaa01e5e36154a9a646bfb5f6b
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6236/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5238" tvg-name="Nick Jr (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/nick-jr.png" group-title="Singtel",Nick Jr (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2554871361984f2cbab58381c6c8b229:70c748d7b90f18c93a0a0fcfa51ad7a0
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5238/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5240" tvg-name="Nickelodeon Asia HD" tvg-logo="https://asset.v3.singtelcast.com/channel/img/nickelodeon-asia-hd.png" group-title="Singtel",Nickelodeon Asia HD
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cbbf4e1194449099bcab539d9d42f07:51c97cf2376ee6c8854f8de682f2ed91
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5240/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5250" tvg-name="HGTV (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/hgtv-hd.png" group-title="Singtel",HGTV (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e831fc6a335c4dd89be92689d3aa14b7:4c3db08bd3d2a9370810d78b1db7577c
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5250/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5254" tvg-name="TLC (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/tlc-hd.png" group-title="Singtel",TLC (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc966e79870440c0ba0731d4859c02e8:83ec9bd6d74dbd3261755cc058031695
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5254/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5056" tvg-name="GMA Pinoy TV" tvg-logo="https://asset.v3.singtelcast.com/channel/img/gma_pinoy_tv.png" group-title="Singtel",GMA Pinoy TV
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9d7038680a9542d8b3d4a5d0e2fb006d:e737f0bde24a2341a6e3d660c90adb4c
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5056/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5689" tvg-name="GMA Life TV" tvg-logo="https://asset.v3.singtelcast.com/channel/img/gma_life_tv.png" group-title="Singtel",GMA Life TV
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e3135fe3b80f4467aee8ed5b2465587e:823a8a0b1f7691a76603c7ae51614a17
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5689/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5690" tvg-name="GMA News TV Intl" tvg-logo="https://asset.v3.singtelcast.com/channel/img/gma_news_tv_intl.png" group-title="Singtel",GMA News TV Intl
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac4cf21d00514d9d8a66734ec034dd9a:097f92a143e910eb5986dbf0da469260
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5690/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6692" tvg-name="Cinema One Global" tvg-logo="https://asset.v3.singtelcast.com/channel/img/cinema_one_global.png" group-title="Singtel",Cinema One Global
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dfe78717200b403fbaa39478e5eee105:2177d35e32ac37a2e451787699a35874
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6692/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="5693" tvg-name="The Filipino Ch (HD)" tvg-logo="https://asset.v3.singtelcast.com/channel/img/the-filipino-channel.png" group-title="Singtel",The Filipino Ch (HD)
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97d0ab7778ac4400900ca3728a6032da:32a863f9c6e49a8fd6b5fbc234d2a27f
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/5693/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
+
+
+#EXTINF:-1 tvg-id="6694" tvg-name="ABS-CBN News Channel" tvg-logo="https://asset.v3.singtelcast.com/channel/img/abs-cbn_news_channel.png" group-title="Singtel",ABS-CBN News Channel
+#EXTVLCOPT:http-referrer=https://watchcast.singtel.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dc2d8b5d622c437d94853989a21b4db3:4345544befacb3798550dce69d64917e
+https://channel.singteltvgo.com/wp/liveorigincluster.poster.iptv.singnet.public/6694/vxfmt=dp/manifest.mpd?device_profile=DASH_OTT_ENC_CENC_AXINOM
 
