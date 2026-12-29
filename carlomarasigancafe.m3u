@@ -9,6 +9,13 @@ https://sr0mvgn.s.gy/FOX_WEATHER
 https://sr0mvgn.s.gy/CNN_US_5K
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/mzhoNBG.png" group-title="Free TV", Abante News TV
 https://sr0mvgn.s.gy/ABANTE
+#EXTINF:-1 tvg-id="FoxNewsInternational.us@SD",Fox News International (1080p)
+http://138.59.177.78:9999/play/a0fx/index.m3u8
+#EXTINF:-1 tvg-id="BBCAmerica.us@East",BBC America (1080p)
+http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+#EXTINF:-1 tvg-id="AXNAsia.sg@Singapore",AXN Asia (720p)
+https://live.msnetworks.net/axn/master.m3u8
+
 https://live-manifest.production-public.tubi.io/live/cfadd98c-b8e5-4150-af1a-aad9487a82ee/playlist.m3u8
 #EXTINF:-1 tvg-id="673411" tvg-logo="https://canvas-lb.tubitv.com/opts/ZiXULUiKSeFNHQ==/6f7f3b3f-a050-4254-82eb-2c705dab77a6/CHgQeDoFMS4xLjlAAQ==" group-title="Games & Competition",Game Show Central
 
